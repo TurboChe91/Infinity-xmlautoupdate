@@ -1,0 +1,75 @@
+﻿<local:MyCard Title="iNFiNiTY · 新周目开启" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+
+    <StackPanel Margin="25,40,23,15">
+
+        <TextBlock TextWrapping="Wrap" Text="✨ 欢迎回到 iNFiNiTY！新周目现已正式开启。" Margin="0,0,0,8" />
+
+        <TextBlock TextWrapping="Wrap" Text="1. 进度重置：全新的开荒挑战，更合理的资源分布。" Margin="0,0,0,4" />
+
+        <TextBlock TextWrapping="Wrap" Text="2. 技术升级：内置优化版 Java 运行环境，提升帧率。" Margin="0,0,0,4" />
+
+        <TextBlock TextWrapping="Wrap" Text="3. 模组更新：针对 1.12.2 核心组件进行了深度调优。" Margin="0,0,0,12" />
+
+        
+
+        <Grid>
+
+            <Grid.ColumnDefinitions>
+
+                <ColumnDefinition Width="1*" />
+
+                <ColumnDefinition Width="1.6*" />
+
+            </Grid.ColumnDefinitions>
+
+            <local:MyButton Grid.Column="0" Margin="0,0,8,0" Height="35" Text="加入官方Q群" ColorType="Highlight"
+
+                            EventType="打开网页" EventData="https://qm.qq.com/q/76WmlSjJf4" />
+
+            <local:MyButton Grid.Column="1" Height="35" Text="查看新周目规则"
+
+                            EventType="弹出窗口" EventData="开荒指南|请遵守服务器规则，严禁使用任何破坏平衡的作弊手段。" />
+
+        </Grid>
+
+    </StackPanel>
+
+</local:MyCard>
+
+
+
+<local:MyCard Title="便捷工具箱" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+
+    <StackPanel Margin="25,40,23,15">
+
+        <TextBlock TextWrapping="Wrap" Text="如果您需要更换光影或材质，可以点击下方按钮快速打开对应目录：" Margin="0,0,0,10" />
+
+        
+
+        <Grid Margin="0,0,0,10">
+
+            <Grid.ColumnDefinitions>
+
+                <ColumnDefinition Width="1*" />
+
+                <ColumnDefinition Width="1*" />
+
+            </Grid.ColumnDefinitions>
+
+            <local:MyButton Grid.Column="0" Margin="0,0,5,0" Height="35" Text="光影文件夹" 
+
+                            EventType="打开文件" EventData="{path}\.minecraft\versions\infinity\shaderpacks" />
+
+            <local:MyButton Grid.Column="1" Margin="5,0,0,0" Height="35" Text="材质文件夹" 
+
+                            EventType="打开文件" EventData="{path}\.minecraft\versions\infinity\resourcepacks" />
+
+        </Grid>
+
+
+
+        <local:MyHint IsWarn="True" Text="温馨提示：当前版本推荐使用特定光影以获得最佳兼容性，若遇崩溃请联系管理。" />
+
+    </StackPanel>
+
+</local:MyCard>
